@@ -8,43 +8,23 @@ const projects = [
     // === AI/ML Projects ===
     {
         id: 1,
-        title: "Face Mask Detection System",
+        title: "AI/ML Laboratory",
         category: ["ai", "cv"],
-        description: "Real-time face mask detection using MobileNetV2 transfer learning and OpenCV. Trained on 7,553 images with high accuracy binary classification.",
-        technologies: ["Python", "TensorFlow", "Keras", "OpenCV", "MobileNetV2"],
+        description: "A collection of computer-vision and machine-learning projects, including real-time face mask detection and engine fault analysis.",
+        technologies: ["Python", "TensorFlow", "Keras", "OpenCV", "scikit-learn"],
         features: [
-            "Real-time webcam detection with DNN face detector",
-            "MobileNetV2 transfer learning (224×224 RGB)",
-            "7,553-image Kaggle dataset (balanced classes)",
-            "Pre-trained .h5 model ready for deployment"
+            "Real-time face mask detection with MobileNetV2",
+            "Face mask model with 96.25% validation accuracy",
+            "Engine fault detection and performance analysis",
+            "Machine-learning experiments and visualizations"
         ],
-        github: "https://github.com/Pranvkumar/coding/tree/main/Projects/Face_Mask_Detection",
+        github: "https://github.com/Pranvkumar/AI-ML-Laboratory",
         metrics: {
-            accuracy: "High accuracy",
-            dataset: "7,553 images",
-            model: "MobileNetV2"
+            accuracy: "96.25% validation",
+            focus: "Computer vision",
+            projects: "AI/ML labs"
         },
         image: "assets/images/face-mask.jpg"
-    },
-    {
-        id: 2,
-        title: "MNIST Neural Network from Scratch",
-        category: ["ai", "ml"],
-        description: "Deep neural network built entirely from scratch using only NumPy — no TensorFlow or Keras. Achieves 98.52% accuracy on MNIST handwritten digit classification.",
-        technologies: ["Python", "NumPy", "Mathematics", "Neural Networks"],
-        features: [
-            "784 → 512 → 512 → 10 architecture (670K params)",
-            "98.52% test accuracy after 30 epochs",
-            "ReLU, Softmax, Cross-Entropy from scratch",
-            "Mini-batch gradient descent with LR decay"
-        ],
-        github: "https://github.com/Pranvkumar/coding/tree/main/Neural%20Network",
-        metrics: {
-            accuracy: "98.52%",
-            params: "670,218",
-            framework: "Pure NumPy"
-        },
-        image: "assets/images/neural-network.jpg"
     },
     {
         id: 3,
@@ -139,30 +119,6 @@ const projects = [
         image: "assets/images/ash-fabric.jpg"
     },
 
-    // === Database Projects ===
-    {
-        id: 7,
-        title: "MySQL & MongoDB Database Labs",
-        category: ["database"],
-        description: "Comprehensive collection of 17+ database experiments covering SQL joins, PL/SQL programming, triggers, cursors, stored procedures, indexing optimization, and MongoDB.",
-        technologies: ["MySQL", "Oracle PL/SQL", "MongoDB", "Database Design", "Query Optimization"],
-        features: [
-            "17+ lab experiments (SQL + PL/SQL + NoSQL)",
-            "Complex joins, subqueries, views",
-            "Stored procedures, functions, cursors",
-            "Triggers & salary audit automation",
-            "40+ strategic indexes (50-80% speedup)",
-            "MongoDB document operations"
-        ],
-        github: "https://github.com/Pranvkumar/coding/tree/main/Database",
-        metrics: {
-            experiments: "17+ labs",
-            speedup: "50-80%",
-            databases: "MySQL + MongoDB"
-        },
-        image: "assets/images/database.jpg"
-    },
-
     // === FinMind ===
     {
         id: 8,
@@ -253,6 +209,167 @@ const projects = [
             shaders: "Custom HLSL"
         },
         image: "assets/images/gamejam.jpg"
+    },
+    {
+        id: 12,
+        title: "AEGIS: BAS Onboard AI Assistant",
+        category: ["ai", "fullstack", "backend"],
+        description: "An offline, edge-first assistant that uses computer vision to track and validate astronaut science experiments and provide voice guidance.",
+        technologies: ["Python", "FastAPI", "React", "Computer Vision"],
+        features: [
+            "Offline human-activity recognition",
+            "Experiment tracking and protocol validation",
+            "Voice guidance for experiment workflows",
+            "Built for Smart India Hackathon 2026"
+        ],
+        github: "https://github.com/Pranvkumar/AI-HAR-For-BAS",
+        metrics: {
+            inference: "Offline",
+            platform: "Edge AI",
+            event: "SIH 2026"
+        },
+        image: "assets/images/aegis.jpg"
+    },
+    {
+        id: 13,
+        title: "Dog vs Cat ANN",
+        category: ["ai", "ml"],
+        description: "A TensorFlow/Keras notebook for binary cat-and-dog image classification, including training, evaluation, and visualizations.",
+        technologies: ["Python", "TensorFlow", "Keras", "NumPy", "scikit-learn"],
+        features: [
+            "End-to-end image classification pipeline",
+            "Training and validation data handling",
+            "Model evaluation and visualizations",
+            "GPU detection with CPU fallback"
+        ],
+        github: "https://github.com/Pranvkumar/Dog-and-Cat-ANN",
+        metrics: {
+            model: "Dense ANN",
+            task: "Binary classification",
+            dataset: "AFHQ"
+        },
+        image: "assets/images/dog-cat-ann.jpg"
+    },
+    {
+        id: 14,
+        title: "Student Attendance Management System",
+        category: ["algorithm"],
+        description: "A C-based data structures project for managing student attendance with a hash-table implementation.",
+        technologies: ["C", "Hash Tables", "Data Structures", "Hashing"],
+        features: [
+            "Hash-table-based attendance records",
+            "Student lookup and record management",
+            "Hashing and collision-handling concepts",
+            "Data structures coursework project"
+        ],
+        github: "https://github.com/Pranvkumar/DSA-PROJECT",
+        metrics: {
+            structure: "Hash table",
+            language: "C",
+            focus: "Attendance"
+        },
+        image: "assets/images/attendance-system.jpg"
+    },
+    {
+        id: 15,
+        title: "IronPulse Gym Management",
+        category: ["fullstack", "backend", "database"],
+        description: "A gym management application with a Spring Boot REST API, MongoDB persistence, and an operations dashboard.",
+        technologies: ["Java 21", "Spring Boot", "MongoDB", "Maven", "Docker"],
+        features: [
+            "Member and payment management",
+            "Dashboard analytics and activity feed",
+            "REST API with layered Spring architecture",
+            "Single-service deployment with Docker"
+        ],
+        github: "https://github.com/Pranvkumar/IronPluse",
+        demo: "https://ironpluse.onrender.com/",
+        metrics: {
+            backend: "Spring Boot 3",
+            database: "MongoDB",
+            deployment: "Render"
+        },
+        image: "assets/images/ironpulse.jpg"
+    },
+    {
+        id: 16,
+        title: "Data Wrangler Environment",
+        category: ["backend", "ai"],
+        description: "A Dockerized OpenEnv environment and client/server starter for experimenting with data-wrangling actions and observations.",
+        technologies: ["Python", "OpenEnv", "Docker"],
+        features: [
+            "OpenEnv-compatible action and observation flow",
+            "Python client and environment server",
+            "Docker-based local execution",
+            "Hugging Face Spaces deployment support"
+        ],
+        github: "https://github.com/Pranvkumar/openenv-data-wrangler",
+        metrics: {
+            runtime: "Docker",
+            interface: "OpenEnv",
+            language: "Python"
+        },
+        image: "assets/images/data-wrangler.jpg"
+    },
+    {
+        id: 17,
+        title: "Traffic Sign & Road Safety Monitor",
+        category: ["ai", "cv", "algorithm"],
+        description: "An educational computer-vision demo for traffic-sign recognition and road-surface segmentation, with models implemented primarily in NumPy.",
+        technologies: ["Python", "NumPy", "scikit-learn", "Computer Vision"],
+        features: [
+            "Traffic-sign detection and classification",
+            "Road-surface segmentation",
+            "NumPy MLP, CNN, LSTM, and CVAE models",
+            "Research and education demo; not safety-certified"
+        ],
+        github: "https://github.com/Pranvkumar/traffic_sign_road_safety_monitor",
+        metrics: {
+            models: "NumPy-based",
+            focus: "Road imagery",
+            use: "Education only"
+        },
+        image: "assets/images/traffic-signs.jpg"
+    },
+    {
+        id: 18,
+        title: "WAQI Air Quality Dashboard",
+        category: ["data", "fullstack"],
+        description: "An India-focused Streamlit dashboard for monitoring live air quality and weather measurements from WAQI stations.",
+        technologies: ["Python", "Streamlit", "WAQI API", "Plotly"],
+        features: [
+            "Live AQI, particulate, and weather readings",
+            "City comparisons across India",
+            "Interactive air-quality visualizations",
+            "Cached API requests"
+        ],
+        github: "https://github.com/Pranvkumar/WAQI-Dashboard",
+        metrics: {
+            data: "Live station readings",
+            region: "India",
+            charts: "Plotly"
+        },
+        image: "assets/images/waqi-dashboard.jpg"
+    },
+    {
+        id: 19,
+        title: "Computer Science Coursework & LLM Experiments",
+        category: ["algorithm", "ai"],
+        description: "A collection of coursework and experiments spanning data structures, algorithms, object-oriented programming, and Python LLM prototypes.",
+        technologies: ["C", "C++", "Java", "Python", "LLMs"],
+        features: [
+            "Data structures and algorithm exercises",
+            "C++ and Java object-oriented programming",
+            "Python retrieval-augmented generation prototype",
+            "LLM inference experiments"
+        ],
+        github: "https://github.com/Pranvkumar/180869680",
+        metrics: {
+            languages: "C, C++, Java, Python",
+            focus: "CS coursework",
+            experiments: "RAG + LLMs"
+        },
+        image: "assets/images/coursework.jpg"
     },
 
 ];
@@ -928,7 +1045,9 @@ function getCategoryIcon(category) {
         'database': 'fas fa-database',
         'fullstack': 'fas fa-layer-group',
         'algorithm': 'fas fa-code-branch',
-        'devops': 'fas fa-cloud'
+        'data': 'fas fa-chart-line',
+        'devops': 'fas fa-cloud',
+        'game': 'fas fa-gamepad'
     };
     return icons[category] || 'fas fa-folder';
 }

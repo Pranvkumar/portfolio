@@ -24,7 +24,7 @@ A modern, responsive portfolio website showcasing my expertise in AI/ML, Full-St
    - Backend Development
    - DevOps & Cloud
    - Frontend Development
-4. **Projects** - 11 featured projects with filtering by category (AI/ML, Backend, Database, Full Stack, DevOps, Game Dev)
+4. **Projects** - 17 featured projects with filtering by category (AI/ML, Algorithms, Backend, Data, Database, Full Stack, DevOps, Game Dev)
 5. **Contact** - Contact form with social media links
 
 ## Technologies Used
@@ -61,28 +61,30 @@ Portfolio/
 
 ## Featured Projects
 
-### AI/ML Projects
-1. **Face Mask Detection** - MobileNetV2-based real-time detector trained on 7,553 images with TensorFlow/Keras and OpenCV
-2. **MNIST Neural Network from Scratch** - 98.52% accuracy handwritten digit classifier built with pure NumPy (no TF/Keras)
+### AI/ML & Computer Vision
+1. **AI/ML Laboratory** - Computer-vision and machine-learning projects including MobileNetV2 face-mask detection and engine fault analysis
+2. **AEGIS: BAS Onboard AI Assistant** - Offline edge assistant for activity recognition, experiment tracking, and protocol guidance
+3. **Dog vs Cat ANN** - TensorFlow/Keras image-classification notebook with training and evaluation workflow
+4. **Traffic Sign & Road Safety Monitor** - Educational traffic-sign and road-segmentation demo with NumPy-based models
+5. **Smart Financial Advisor** - FastAPI backend with Finnhub API integration and AI-powered analysis
+6. **FinMind: AI-Powered Finance Manager** - Finance manager with receipt scanning, smart categorization, and LLM-powered coaching
+7. **CORSAIR: Ocean Hazard Detection System** - Ocean-hazard monitoring with NLP and AI risk assessment (Smart India Hackathon 2024)
 
-### Full-Stack & Backend
-3. **Smart Financial Advisor** - FastAPI backend with Finnhub API integration and AI-powered analysis
-4. **Flight Price Prediction Engine** - React + TypeScript frontend with FastAPI backend and ML models
-5. **Student Management System v4.0** - Flask app with MySQL, 80+ API endpoints, role-based access
+### Full-Stack, Backend & Data
+8. **Flight Price Prediction Engine** - Flight search and price insights with a FastAPI backend
+9. **Student Management System** - Flask and MySQL application with role-based access and REST APIs
+10. **IronPulse Gym Management** - Spring Boot and MongoDB application with member, payment, and dashboard features
+11. **SyncWave: Real-Time Collaborative Editor** - CRDT-based editor with offline-first architecture and live cursors
+12. **WAQI Air Quality Dashboard** - India-focused live air-quality and weather dashboard built with Streamlit
+13. **Data Wrangler Environment** - Dockerized OpenEnv client/server environment for data-wrangling experiments
 
-### DevOps & Cloud
-6. **ASH-Fabric: Self-Healing Cloud Infrastructure** - Autonomous microservices platform with 3 AI agents, NATS messaging, Docker orchestration, Next.js dashboard, and automated incident remediation
-
-### Database & Systems
-7. **MySQL & MongoDB Database Labs** - 17+ experiments covering joins, views, triggers, cursors, PL/SQL, indexing, and MongoDB
-
-### AI & Full-Stack
-8. **FinMind: AI-Powered Finance Manager** - AI personal finance manager with receipt scanning, smart categorization, and LLM-powered financial coaching
-9. **SyncWave: Real-Time Collaborative Editor** - CRDT-based real-time collaborative editor with offline-first architecture, live cursors, and rich text editing
-10. **CORSAIR: Ocean Hazard Detection System** - Intelligent ocean hazard detection platform with NLP monitoring and AI risk assessment (Smart India Hackathon 2024)
+### Algorithms, Systems & Cloud
+14. **Student Attendance Management System** - C-based attendance project using a hash-table implementation
+15. **Computer Science Coursework & LLM Experiments** - Data structures, algorithms, OOP, RAG, and LLM prototypes
+16. **ASH-Fabric: Self-Healing Cloud Infrastructure** - Autonomous microservices platform with AI agents, NATS messaging, Docker orchestration, and incident remediation
 
 ### Game Development
-11. **Global Game Jam 2025** - Unity game with custom shaders developed during 48-hour Global Game Jam challenge
+17. **Global Game Jam 2025** - Unity game with custom shaders developed during a 48-hour game jam
 
 ## Local Development
 
@@ -113,7 +115,7 @@ const projects = [
     {
         id: 1,
         title: "Your Project",
-        category: "ai", // ai, backend, database, fullstack, devops
+        category: "ai", // ai, ml, cv, algorithm, data, backend, database, fullstack, devops, game
         description: "Project description",
         technologies: ["Tech1", "Tech2"],
         features: ["Feature 1", "Feature 2"],
@@ -197,4 +199,4 @@ This project is open source and available under the [MIT License](LICENSE).
 
 ---
 
-**Last Updated**: February 2026
+**Last Updated**: December 2026
